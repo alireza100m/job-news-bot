@@ -3,7 +3,7 @@
 "title": "استخدام سازمان انتقال خون",
 "link": "https://www.e-estekhdam.com/?p=156840",
 "posted": 1794410637.709822,
-"checked": 1797459390.3123643,
+"checked": 1797499404.719461,
 "status": "دریافت کارت",
 "deadline": "1405/08/06 تا 1405/08/22",
 "card": "1405/09/24",
@@ -16,7 +16,7 @@
 "title": "استخدام تبدیل وضعیت کارکنان",
 "link": "https://www.e-estekhdam.com/?p=1737526",
 "posted": 1794410637.7098281,
-"checked": 1797459390.3123674,
+"checked": 1797499404.7194636,
 "status": "دریافت کارت",
 "deadline": "1405/08/17 تا 1405/08/21",
 "card": "1405/09/24",
@@ -29,7 +29,7 @@
 "title": "استخدام شرکت پتروشیمی شیراز",
 "link": "https://www.e-estekhdam.com/?p=1583394",
 "posted": 1794410637.7098324,
-"checked": 1797459390.3123689,
+"checked": 1797499404.719465,
 "status": "در انتظار نتایج",
 "deadline": "1405/08/11 تا 1405/09/03",
 "exam": "1405/09/12",
@@ -43,7 +43,7 @@
 "title": "استخدام شرکت فراگیر سلامت همراه ایرانیان",
 "link": "https://www.e-estekhdam.com/?p=1656461",
 "posted": 1794410637.7098355,
-"checked": 1797459390.31237,
+"checked": 1797499404.7194662,
 "status": "ثبت نام",
 "deadline": "1405/07/22 تا 1405/12/10"
 },
@@ -51,7 +51,7 @@
 "title": "استخدام دانشگاه علوم پزشکی اراک",
 "link": "https://www.e-estekhdam.com/?p=223624",
 "posted": 1794410637.7098367,
-"checked": 1797459390.3123715,
+"checked": 1797499404.7194672,
 "status": "ثبت نام",
 "deadline": "1405/08/30 تا 1405/10/10"
 },
@@ -59,9 +59,9 @@
 "title": "استخدام دانشگاه علوم پزشکی بوشهر",
 "link": "https://www.e-estekhdam.com/?p=562924",
 "posted": 1794410637.709838,
-"checked": 1794721666.3576374,
+"checked": 1797499404.719468,
 "status": "ثبت نام",
-"deadline": "1405/08/16 تا 1405/08/24",
+"deadline": "1405/09/24 تا 1405/10/07",
 "card": "1405/08/25",
 "exam": "1405/08/25",
 "reg_url": null,
@@ -82,7 +82,7 @@
 "title": "استخدام شرکت‌های گل گهر (دانش آموختگان برتر)",
 "link": "https://www.e-estekhdam.com/?p=1060687",
 "posted": 1794410637.7098417,
-"checked": 1797459390.312373,
+"checked": 1797499404.7194688,
 "status": "در انتظار دریافت کارت",
 "deadline": "تا 1405/12/12",
 "card": null,
@@ -151,7 +151,7 @@
 "exam": null,
 "reg_url": null,
 "status": null,
-"checked": 1797429690.3399725,
+"checked": 1797499424.102641,
 "msg": 127
 },
 "https://iranestekhdam.ir/%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d9%85%d8%aa%d8%b1%d8%ac%d9%85-%d8%b1%d8%b3%d9%85%db%8c-%da%a9%d8%aa%d8%a8%db%8c-%d9%88-%d8%b4%d9%81%d8%a7%d9%87%db%8c-%d9%82%d9%88%d9%87-%d9%82%d8%b6%d8%a7": {
@@ -190,8 +190,8 @@
 "card": "1405/09/23",
 "exam": "1405/09/26",
 "reg_url": "https://sanjesh.sbu.ac.ir/exm/TPPH1",
-"status": "دریافت کارت",
-"checked": 1797379918.6074991,
+"status": "در انتظار نتایج",
+"checked": 1797499404.7194726,
 "msg": 308,
 "reminded_for": "1405/09/01 تا 1405/09/12",
 "card_done": true
@@ -232,7 +232,7 @@
 "exam": null,
 "reg_url": null,
 "status": "در حال ثبت نام",
-"checked": 1797429690.3399725,
+"checked": 1797499424.102641,
 "msg": 259,
 "reminded_for": "تا 6 آذرماه 1405"
 },
@@ -329,7 +329,7 @@
 "exam": "۱۴۰۵/۰۹/۲۷",
 "reg_url": "https://qmb.iran-azmoon.ir/Register.aspx",
 "status": "در حال ثبت نام",
-"checked": 1797379936.6128428,
+"checked": 1797499424.102641,
 "msg": 242,
 "reminded_for": "۱۴۰۵/۰۹/۰۱ تا ۱۴۰۵/۰۹/۱۶"
 },
@@ -355,7 +355,7 @@
 "exam": "1405/10/03",
 "reg_url": "https://www.azmoon360.com/pnushazand",
 "status": "در انتظار دریافت کارت",
-"checked": 1797459390.312381,
+"checked": 1797499404.7194772,
 "msg": 284,
 "reminded_for": "1405/09/07 تا 1405/09/15"
 },
@@ -394,14 +394,14 @@
 "exam": null,
 "reg_url": null,
 "status": null,
-"checked": 1797379936.6128428,
+"checked": 1797499424.102641,
 "msg": 287
 },
 "https://www.e-estekhdam.com/?p=1333569": {
 "title": "استخدام شرکت مهندسین باختر مشاور",
 "link": "https://www.e-estekhdam.com/?p=1333569",
 "posted": 1795854467.6240962,
-"checked": 1797459390.3123832,
+"checked": 1797499404.7194796,
 "status": "ثبت نام",
 "deadline": "1405/09/08 تا 1405/10/05",
 "card": "1405/10/08",
@@ -429,7 +429,7 @@
 "exam": null,
 "reg_url": null,
 "status": null,
-"checked": 1797379936.6128428,
+"checked": 1797499424.102641,
 "msg": 304
 },
 "https://iranestekhdam.ir/%d8%ac%d8%b2%d8%a6%db%8c%d8%a7%d8%aa-%d9%86%d8%b8%d8%a7%d9%85-%d8%b1%d8%aa%d8%a8%d9%87-%d8%a8%d9%86%d8%af%db%8c-%d9%85%d8%b9%d9%84%d9%85%d8%a7%d9%86": {
@@ -453,7 +453,7 @@
 "exam": null,
 "reg_url": null,
 "status": null,
-"checked": 1797379936.6128428,
+"checked": 1797499424.102641,
 "msg": 313
 },
 "https://iranestekhdam.ir/%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d8%b4%d8%b1%da%a9%d8%aa-%d8%a2%d8%a8-%d9%88-%d9%81%d8%a7%d8%b6%d9%84%d8%a7%d8%a8": {
@@ -476,8 +476,8 @@
 "card": null,
 "exam": "1405/10/04",
 "reg_url": null,
-"status": "ثبت نام",
-"checked": 1797459390.3123853,
+"status": "در انتظار دریافت کارت",
+"checked": 1797499404.7194817,
 "msg": 376,
 "reminded_for": "1405/09/15 تا 1405/09/25"
 },
@@ -548,20 +548,20 @@
 "exam": "1405/10/24",
 "reg_url": "https://azmoon.nri.ac.ir/azmoon106/",
 "status": "ثبت نام",
-"checked": 1797459390.3123887,
+"checked": 1797499404.7194839,
 "msg": 399
 },
 "https://www.e-estekhdam.com/?p=1644783": {
 "title": "استخدام مهندسی تاسیسات و انرژی تامین استان فارس",
 "link": "https://www.e-estekhdam.com/?p=1644783",
 "posted": 1796832290.2898197,
-"deadline": "1405/09/18 تا 1405/09/30",
+"deadline": "1405/09/26 تا 1405/10/11",
 "card": null,
-"exam": "1405/10/08",
-"reg_url": "https://azmoon.tamin-eng.ir/exam/8",
-"status": "ثبت نام",
-"checked": 1797307073.4161608,
-"msg": 400
+"exam": "1405/10/29",
+"reg_url": "https://azmoon.tamin-eng.ir/exam/27",
+"status": "در حال ثبت‌نام",
+"checked": 1797499421.0902238,
+"msg": 434
 },
 "https://iranestekhdam.ir/%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C": {
 "title": "استخدام دانشگاه آزاد اسلامی",
@@ -597,7 +597,7 @@
 "exam": "1405/10/10",
 "reg_url": "https://bakhtarpc2.iran-azmoon.ir/Home.aspx",
 "status": "ثبت نام",
-"checked": 1797459390.3123908,
+"checked": 1797499404.7194862,
 "msg": 414
 },
 "https://www.e-estekhdam.com/?p=1575931": {
@@ -609,14 +609,14 @@
 "exam": null,
 "reg_url": "https://iran-transfo.com/%d8%a2%da%af%d9%87%db%8c-%d8%ac%d8%b0%d8%a8-%d9%86%db%8c%d8%b1%d9%88%db%8c-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c-%d8%a2%d8%b0%d8%b11405/",
 "status": "ثبت نام",
-"checked": 1797459390.3123918,
+"checked": 1797499404.719487,
 "msg": 417
 },
 "https://www.e-estekhdam.com/?p=150796": {
 "title": "استخدام تامین اجتماعی",
 "link": "https://www.e-estekhdam.com/?p=150796",
 "posted": 1797293518.60745,
-"checked": 1797459390.3123927,
+"checked": 1797499404.719488,
 "status": "ثبت نام",
 "deadline": "1405/09/25 تا 1405/10/05",
 "card": "1405/10/19",
@@ -631,7 +631,7 @@
 "exam": null,
 "reg_url": null,
 "status": "ثبت نام",
-"checked": 1797459390.3123934,
+"checked": 1797499404.7194886,
 "msg": 423
 },
 "https://www.e-estekhdam.com/?p=1709975": {
@@ -643,7 +643,20 @@
 "exam": null,
 "reg_url": "https://mpedc.porsline.ir/s/ArakReAzar",
 "status": "ثبت نام",
-"checked": 1797459390.312394,
-"msg": 424
+"checked": 1797499404.7194893,
+"msg": 424,
+"reminded_for": "1405/09/24 تا 1405/09/28"
+},
+"https://www.e-estekhdam.com/?p=223645": {
+"title": "استخدام دانشگاه علوم پزشکی زاهدان",
+"link": "https://www.e-estekhdam.com/?p=223645",
+"posted": 1797499411.7175279,
+"deadline": "1405/11/25 تا 1405/10/01",
+"card": null,
+"exam": null,
+"reg_url": "https://behdasht2.hrtc.ir/hrt/",
+"status": "به‌زودی (هنوز شروع نشده)",
+"checked": 1797499411.7175293,
+"msg": 433
 }
 }
