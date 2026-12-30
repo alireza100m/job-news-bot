@@ -165,7 +165,7 @@
 "exam": "۱۴۰۵/۱۰/۲۴",
 "reg_url": "https://register2.sanjesh.org/EmpJinterpreter140508/",
 "status": "در حال ثبت نام",
-"checked": 1798569441.705992,
+"checked": 1798626335.0633106,
 "msg": 221,
 "reminded_for": "۱۴۰۵/۰۸/۲۳ تا ۱۴۰۵/۰۹/۱۰"
 },
@@ -234,7 +234,7 @@
 "exam": null,
 "reg_url": null,
 "status": "در حال ثبت نام",
-"checked": 1798540423.048645,
+"checked": 1798626335.0633106,
 "msg": 259,
 "reminded_for": "تا 6 آذرماه 1405"
 },
@@ -318,7 +318,7 @@
 "exam": "۱۴۰۵/۱۰/۱۰",
 "reg_url": "https://dastyar1.sanjeshp.ir/SalahiyatParastari/",
 "status": "در حال ثبت نام",
-"checked": 1798540423.048645,
+"checked": 1798626335.0633106,
 "msg": 239,
 "reminded_for": "۱۴۰۵/۰۹/۰۳ تا ۱۴۰۵/۰۹/۰۸"
 },
@@ -435,7 +435,7 @@
 "exam": null,
 "reg_url": null,
 "status": null,
-"checked": 1798540423.048645,
+"checked": 1798626335.0633106,
 "msg": 304
 },
 "https://iranestekhdam.ir/%d8%ac%d8%b2%d8%a6%db%8c%d8%a7%d8%aa-%d9%86%d8%b8%d8%a7%d9%85-%d8%b1%d8%aa%d8%a8%d9%87-%d8%a8%d9%86%d8%af%db%8c-%d9%85%d8%b9%d9%84%d9%85%d8%a7%d9%86": {
@@ -459,7 +459,7 @@
 "exam": null,
 "reg_url": null,
 "status": null,
-"checked": 1798540423.048645,
+"checked": 1798626335.0633106,
 "msg": 313
 },
 "https://iranestekhdam.ir/%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d8%b4%d8%b1%da%a9%d8%aa-%d8%a2%d8%a8-%d9%88-%d9%81%d8%a7%d8%b6%d9%84%d8%a7%d8%a8": {
@@ -570,7 +570,8 @@
 "reg_url": "https://azmoon.tamin-eng.ir/exam/27",
 "status": "ثبت نام",
 "checked": 1798589626.4594533,
-"msg": 434
+"msg": 434,
+"reminded_for": "1405/09/26 تا 1405/10/11"
 },
 "https://iranestekhdam.ir/%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C": {
 "title": "استخدام دانشگاه آزاد اسلامی",
@@ -581,7 +582,7 @@
 "exam": null,
 "reg_url": "https://bpj.iau.ir/TA",
 "status": "در حال ثبت نام",
-"checked": 1798540423.048645,
+"checked": 1798626335.0633106,
 "msg": 408,
 "reminded_for": "۱۴۰۵/۰۹/۲۶ تا ۱۴۰۵/۰۹/۲۹"
 },
@@ -710,7 +711,8 @@
 "reg_url": "https://behdasht2.hrtc.ir/hrt/profile/",
 "status": "ثبت نام",
 "checked": 1798589626.4594595,
-"msg": 477
+"msg": 477,
+"reminded_for": "1405/10/01 تا 1405/10/10"
 },
 "https://www.e-estekhdam.com/?p=1647274": {
 "title": "استخدام شرکت فولاد امیرکبیر کاشان",
